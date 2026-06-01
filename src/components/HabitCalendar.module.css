@@ -1,0 +1,335 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.head {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: var(--bg-3);
+  color: var(--accent-strong);
+  font-weight: 800;
+  font-size: 0.8rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  margin-bottom: 0.6rem;
+}
+
+.title {
+  font-size: 1.35rem;
+  margin-bottom: 0.4rem;
+}
+
+.viewSwitch {
+  display: flex;
+  background: var(--bg-2);
+  border-radius: 999px;
+  padding: 0.25rem;
+}
+
+.viewBtn {
+  border: none;
+  background: transparent;
+  border-radius: 999px;
+  padding: 0.5rem 1rem;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--text-soft);
+  transition: all 0.15s ease;
+}
+
+.viewActive {
+  background: #fff;
+  color: var(--accent-strong);
+  box-shadow: var(--shadow-card);
+}
+
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.25rem;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  border: 2px solid var(--line);
+  background: var(--surface);
+  border-radius: 999px;
+  padding: 0.55rem 0.95rem;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--text-soft);
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.tab:hover {
+  border-color: var(--primary);
+}
+
+.tabActive {
+  border-color: var(--primary-strong);
+  background: linear-gradient(135deg, var(--primary), var(--primary-strong));
+  color: #fff;
+}
+
+.tabName {
+  font-weight: 800;
+}
+
+.tabCount {
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 999px;
+  padding: 0.05rem 0.5rem;
+  font-size: 0.75rem;
+  color: var(--primary-ink);
+}
+
+.tabActive .tabCount {
+  background: rgba(255, 255, 255, 0.3);
+  color: #fff;
+}
+
+.calendarCard,
+.listCard,
+.progressPanel {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--line);
+}
+
+.weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+}
+
+.weekday {
+  text-align: center;
+  font-weight: 800;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.5rem;
+}
+
+.blank {
+  aspect-ratio: 1;
+}
+
+.cell {
+  aspect-ratio: 1;
+  border: 2px solid var(--line);
+  background: var(--surface-soft);
+  border-radius: var(--radius-sm);
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 0.4rem;
+  transition: all 0.15s ease;
+}
+
+.cell:hover {
+  border-color: var(--primary);
+  transform: translateY(-2px);
+}
+
+.cellNum {
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: var(--text-soft);
+}
+
+.cellDone {
+  background: linear-gradient(135deg, var(--mint) 0%, #6ee7b7 100%);
+  border-color: var(--mint-strong);
+}
+
+.cellDone .cellNum {
+  color: #065f46;
+}
+
+.cellCheck {
+  position: absolute;
+  bottom: 0.25rem;
+  right: 0.35rem;
+  font-weight: 900;
+  color: var(--mint-strong);
+  font-size: 1rem;
+}
+
+.cellToday {
+  border-color: var(--accent-strong);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.18);
+}
+
+/* Список по дням */
+.listCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  max-height: 560px;
+  overflow-y: auto;
+}
+
+.dayRow {
+  display: flex;
+  gap: 1rem;
+  padding: 0.7rem;
+  border-radius: var(--radius-md);
+  background: var(--surface-soft);
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.dayRowToday {
+  background: var(--bg-3);
+  outline: 2px solid var(--accent);
+}
+
+.dayHead {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 70px;
+}
+
+.dayNum {
+  font-size: 1.4rem;
+  font-weight: 900;
+  color: var(--primary-ink);
+}
+
+.dayName {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  display: flex;
+  flex-direction: column;
+}
+
+.todayTag {
+  color: var(--accent-strong);
+}
+
+.dayHabits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  flex: 1;
+}
+
+.habitChip {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  border: 2px solid var(--line);
+  background: #fff;
+  border-radius: 999px;
+  padding: 0.35rem 0.7rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-soft);
+  transition: all 0.15s ease;
+}
+
+.habitChip:hover {
+  border-color: var(--primary);
+}
+
+.habitChipDone {
+  border-color: var(--mint-strong);
+  background: var(--mint);
+  color: #065f46;
+}
+
+.chipName {
+  font-weight: 700;
+}
+
+.chipMark {
+  font-weight: 900;
+}
+
+.progressPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.progressTitle {
+  font-size: 1.1rem;
+  color: var(--primary-ink);
+}
+
+.progressList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 0.6rem;
+}
+
+.progressPanel .btn {
+  align-self: flex-start;
+}
+
+/* Пустое состояние */
+.empty {
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  padding: 3rem 2rem;
+  text-align: center;
+  box-shadow: var(--shadow-soft);
+  border: 1px solid var(--line);
+}
+
+.emptyCat {
+  font-size: 3.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.emptyTitle {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 560px) {
+  .head {
+    flex-direction: column;
+  }
+  .progressPanel .btn {
+    align-self: stretch;
+  }
+  .grid,
+  .weekdays {
+    gap: 0.3rem;
+  }
+  .cell {
+    padding: 0.25rem;
+  }
+}

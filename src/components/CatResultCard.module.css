@@ -1,0 +1,77 @@
+.card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  padding: 2rem 1.5rem;
+  text-align: center;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.confettiLeft,
+.confettiRight {
+  position: absolute;
+  top: 1rem;
+  animation: pop 0.4s ease;
+}
+
+.confettiLeft {
+  left: 1rem;
+  transform: scaleX(-1);
+}
+
+.confettiRight {
+  right: 1rem;
+}
+
+@keyframes pop {
+  from { transform: scale(0.5); opacity: 0; }
+}
+
+.happy {
+  background: linear-gradient(135deg, #fef9c3 0%, #fde68a 100%);
+}
+
+.cheer {
+  background: linear-gradient(135deg, var(--bg-1) 0%, #fbcfe8 100%);
+}
+
+.support {
+  background: linear-gradient(135deg, var(--bg-2) 0%, #c7d2fe 100%);
+}
+
+.cat {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  animation: bounce 2.2s ease-in-out infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50% { transform: translateY(-10px) rotate(2deg); }
+}
+
+.title {
+  font-size: 1.35rem;
+  margin: 0.75rem 0 0.5rem;
+  color: var(--text);
+}
+
+.message {
+  font-size: 0.98rem;
+  color: var(--text);
+  max-width: 420px;
+  margin: 0 auto;
+  opacity: 0.85;
+}
+
+.paws {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-top: 1rem;
+  opacity: 0.7;
+}
